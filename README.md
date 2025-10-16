@@ -1,0 +1,2 @@
+# Dynamicassortment
+Dinamic Assortment Optimization
